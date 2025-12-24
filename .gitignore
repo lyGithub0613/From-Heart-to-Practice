@@ -1,0 +1,75 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+*.egg-info/
+dist/
+build/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+data/
+
+# Logs
+*.log
+logs/
+
+# Build outputs
+dist/
+build/
+*.map
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Project specific
+From Heart to Practice.code-workspace
+
+# System files (Windows)
+AppData/
+*.lnk
+Desktop.ini
+
+# Chrome and browser data
+**/Chrome/
+**/Google/
+**/Microsoft/
+**/AppData/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+
+
